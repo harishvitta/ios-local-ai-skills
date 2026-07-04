@@ -1,0 +1,15 @@
+# macOS
+.DS_Store
+
+# Editor
+.vscode/
+.idea/
+
+# opencode local config (keep the .example checked in, not your real one)
+opencode.json
+
+# Xcode (if sample/test projects are added later)
+*.xcuserstate
+xcuserdata/
+DerivedData/
+.build/
